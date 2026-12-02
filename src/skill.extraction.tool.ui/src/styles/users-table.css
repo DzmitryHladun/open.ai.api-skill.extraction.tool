@@ -1,0 +1,121 @@
+.users-table {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.users-table__controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.users-table__search {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+}
+
+.users-table__search input {
+  min-width: 240px;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid rgba(15, 23, 42, 0.2);
+}
+
+.users-table__meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+
+.users-table__scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 760px;
+}
+
+tbody tr {
+  cursor: pointer;
+}
+
+tbody tr.selected {
+  background: rgba(28, 78, 128, 0.12);
+}
+
+th,
+ td {
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.1);
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+th {
+  font-weight: 600;
+}
+
+
+
+.users-table__empty {
+  text-align: center;
+  padding: 1.5rem 0;
+  opacity: 0.7;
+}
+
+.users-table__pagination {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+}
+
+.users-table__pagination button {
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid rgba(15, 23, 42, 0.2);
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.users-table__pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.users-table__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.users-table__skills {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.skill-chip {
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.15);
+  background: #ffffff;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+/* Skills that came from a CV extraction. */
+.skill-chip--cv {
+  border-color: rgba(28, 78, 128, 0.35);
+  background: var(--accent-soft);
+}

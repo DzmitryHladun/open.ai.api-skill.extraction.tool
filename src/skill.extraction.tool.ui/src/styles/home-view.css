@@ -1,0 +1,213 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.home-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.95rem;
+  flex-wrap: wrap;
+}
+
+.home-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+
+.home-spinner-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 30;
+}
+
+.home-spinner {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  --spinner-color: rgba(15, 23, 42, 0.7);
+}
+
+.home-spinner div {
+  flex: 0 0 calc((100% - 10px) / 3);
+  height: calc((100% - 10px) / 3);
+  background: var(--spinner-color);
+  border-radius: 4px;
+  animation: home-spinner-pulse 1s infinite ease-in-out;
+}
+
+.home-spinner div:nth-child(1) { animation-delay: 0s; }
+.home-spinner div:nth-child(2) { animation-delay: 0.1s; }
+.home-spinner div:nth-child(3) { animation-delay: 0.2s; }
+.home-spinner div:nth-child(4) { animation-delay: 0.1s; }
+.home-spinner div:nth-child(5) { animation-delay: 0.2s; }
+.home-spinner div:nth-child(6) { animation-delay: 0.3s; }
+.home-spinner div:nth-child(7) { animation-delay: 0.2s; }
+.home-spinner div:nth-child(8) { animation-delay: 0.3s; }
+.home-spinner div:nth-child(9) { animation-delay: 0.4s; }
+
+@keyframes home-spinner-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.home-toast-stack {
+  position: fixed;
+  top: 1.25rem;
+  right: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  z-index: 20;
+}
+
+.home-toast {
+  background: #fff5f5;
+  border: 1px solid rgba(185, 28, 28, 0.3);
+  color: #b91c1c;
+  padding: 0.6rem 0.9rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+  max-width: 320px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.home-toast__close {
+  border: none;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
+  padding: 0.1rem 0.3rem;
+}
+
+.home-create-group {
+  position: relative;
+}
+
+.home-create-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  border-radius: 12px;
+  padding: 0.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 160px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+  z-index: 5;
+}
+
+.home-create-menu button {
+  border: none;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 0.45rem 0.75rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.home-create-menu button:hover {
+  background: #f6f7f9;
+}
+
+.home-create-menu button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.home-create-input {
+  display: none;
+}
+
+.home-refresh {
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.2);
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.home-refresh:hover {
+  border-color: rgba(15, 23, 42, 0.35);
+}
+
+.home-refresh:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.home-create {
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.2);
+  background: #f2f4f7;
+  cursor: pointer;
+}
+
+.home-create:hover {
+  border-color: rgba(15, 23, 42, 0.35);
+}
+
+.home-update {
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.2);
+  background: #f8f0e8;
+  cursor: pointer;
+}
+
+.home-update:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.home-update:hover {
+  border-color: rgba(15, 23, 42, 0.35);
+}
+
+.home-delete {
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid rgba(185, 28, 28, 0.4);
+  background: #fff5f5;
+  color: #b91c1c;
+  cursor: pointer;
+}
+
+.home-delete:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.home-delete:hover {
+  border-color: rgba(185, 28, 28, 0.7);
+}
+
+.home-toast--success {
+  background: #f0fdf4;
+  border-color: rgba(21, 128, 61, 0.3);
+  color: #15803d;
+}
